@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hamad — Web Developer crafting modern, responsive digital experiences. Specializing in React, Next.js, and performance-driven web applications.">
+  <meta name="author" content="Hamad">
+
+  <meta property="og:title" content="Hamad — Web Developer">
+  <meta property="og:description" content="I craft digital experiences that inspire. Web developer specializing in modern, responsive websites and applications.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="favicon.svg">
+
+  <title>Hamad — Web Developer</title>
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="#" class="nav__logo" aria-label="Hamad - Home">H</a>
+
+      <ul class="nav__list" id="navList" role="menubar">
+        <li class="nav__item" role="none">
+          <a href="#about" class="nav__link" role="menuitem" data-section="about">About</a>
+        </li>
+        <li class="nav__item" role="none">
+          <a href="#services" class="nav__link" role="menuitem" data-section="services">Services</a>
+        </li>
+        <li class="nav__item" role="none">
+          <a href="#experience" class="nav__link" role="menuitem" data-section="experience">Experience</a>
+        </li>
+        <li class="nav__item" role="none">
+          <a href="#contact" class="nav__link" role="menuitem" data-section="contact">Contact</a>
+        </li>
+      </ul>
+
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme" type="button">
+          <svg class="theme-toggle__icon theme-toggle__icon--sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+          <svg class="theme-toggle__icon theme-toggle__icon--moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navList" type="button">
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="hero__shapes" aria-hidden="true">
+        <span class="hero__shape hero__shape--1"></span>
+        <span class="hero__shape hero__shape--2"></span>
+        <span class="hero__shape hero__shape--3"></span>
+        <span class="hero__shape hero__shape--4"></span>
+        <span class="hero__shape hero__shape--5"></span>
+        <span class="hero__shape hero__shape--6"></span>
+      </div>
+
+      <div class="hero__content container">
+        <p class="hero__greeting animate-on-scroll" data-delay="0">Hello, I'm</p>
+        <h1 class="hero__title animate-on-scroll" data-delay="100">Hamad</h1>
+        <div class="hero__subtitle animate-on-scroll" data-delay="200">
+          <span class="hero__subtitle-prefix">I'm a&nbsp;</span>
+          <span class="hero__typed" id="typedText"></span>
+          <span class="hero__cursor" aria-hidden="true">|</span>
+        </div>
+        <p class="hero__tagline animate-on-scroll" data-delay="300">I craft digital experiences that inspire.</p>
+        <div class="hero__cta animate-on-scroll" data-delay="400">
+          <a href="#experience" class="btn btn--primary">View My Work</a>
+          <a href="#contact" class="btn btn--outline">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+      <div class="container">
+        <h2 class="section__title animate-on-scroll">About Me</h2>
+        <p class="section__subtitle animate-on-scroll" data-delay="50">Get to know the person behind the code</p>
+
+        <div class="about__grid">
+          <div class="about__photo-wrapper animate-on-scroll" data-delay="100">
+            <div class="about__photo">
+              <span class="about__initials">H</span>
+            </div>
+            <div class="about__photo-ring" aria-hidden="true"></div>
+          </div>
+
+          <div class="about__content">
+            <p class="about__bio animate-on-scroll" data-delay="150">
+              I'm a passionate web developer with a keen eye for design and a love for clean code. I specialize in building modern, responsive websites and web applications that not only look great but perform exceptionally.
+            </p>
+            <p class="about__bio animate-on-scroll" data-delay="200">
+              With years of experience in the industry, I've had the privilege of working with startups, agencies, and enterprise clients — always pushing for pixel-perfect results and thoughtful user experiences. I believe great software is built at the intersection of design and engineering.
+            </p>
+
+            <div class="about__skills animate-on-scroll" data-delay="250">
+              <h3 class="about__skills-title">Tech Stack</h3>
+              <div class="about__skills-list">
+                <span class="skill-tag">HTML</span>
+                <span class="skill-tag">CSS</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">React</span>
+                <span class="skill-tag">Next.js</span>
+                <span class="skill-tag">Tailwind CSS</span>
+                <span class="skill-tag">Node.js</span>
+                <span class="skill-tag">TypeScript</span>
+                <span class="skill-tag">Git</span>
+                <span class="skill-tag">Figma</span>
+              </div>
+            </div>
+
+            <a href="#" class="btn btn--primary animate-on-scroll" data-delay="300" onclick="event.preventDefault()">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px;">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              Download Resume
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section" id="services">
+      <div class="container">
+        <h2 class="section__title animate-on-scroll">Services</h2>
+        <p class="section__subtitle animate-on-scroll" data-delay="50">What I bring to the table</p>
+
+        <div class="services__grid">
+          <article class="service-card animate-on-scroll" data-delay="100">
+            <div class="service-card__accent" aria-hidden="true"></div>
+            <div class="service-card__icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"/>
+                <polyline points="8 6 2 12 8 18"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Web Development</h3>
+            <p class="service-card__desc">Custom websites built with modern technologies, optimized for performance and user experience.</p>
+          </article>
+
+          <article class="service-card animate-on-scroll" data-delay="200">
+            <div class="service-card__accent" aria-hidden="true"></div>
+            <div class="service-card__icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="13.5" cy="6.5" r="2.5"/>
+                <circle cx="6" cy="12" r="2.5"/>
+                <circle cx="18" cy="18" r="2.5"/>
+                <path d="M8.5 8l3-1.5"/>
+                <path d="M8 10l8 6"/>
+                <path d="M15.5 16.5l2.5 1.5"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">UI/UX Design</h3>
+            <p class="service-card__desc">Beautiful, intuitive interfaces designed to delight users and drive conversions.</p>
+          </article>
+
+          <article class="service-card animate-on-scroll" data-delay="300">
+            <div class="service-card__accent" aria-hidden="true"></div>
+            <div class="service-card__icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                <line x1="8" y1="21" x2="16" y2="21"/>
+                <line x1="12" y1="17" x2="12" y2="21"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Responsive Design</h3>
+            <p class="service-card__desc">Pixel-perfect layouts that work flawlessly across all devices and screen sizes.</p>
+          </article>
+
+          <article class="service-card animate-on-scroll" data-delay="400">
+            <div class="service-card__accent" aria-hidden="true"></div>
+            <div class="service-card__icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a10 10 0 1 0 10 10"/>
+                <path d="M12 2v10l6.93-4"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Performance Optimization</h3>
+            <p class="service-card__desc">Lightning-fast load times and smooth interactions that keep users engaged.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience section" id="experience">
+      <div class="container">
+        <h2 class="section__title animate-on-scroll">Experience</h2>
+        <p class="section__subtitle animate-on-scroll" data-delay="50">My professional journey</p>
+
+        <div class="timeline">
+          <div class="timeline__item animate-on-scroll" data-delay="100">
+            <div class="timeline__dot" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <span class="timeline__date">2022 — Present</span>
+              <h3 class="timeline__title">Senior Web Developer</h3>
+              <span class="timeline__company">TechCorp Solutions</span>
+              <p class="timeline__desc">Leading frontend development for enterprise clients, implementing modern React architectures and design systems.</p>
+            </div>
+          </div>
+
+          <div class="timeline__item animate-on-scroll" data-delay="200">
+            <div class="timeline__dot" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <span class="timeline__date">2020 — 2022</span>
+              <h3 class="timeline__title">Frontend Developer</h3>
+              <span class="timeline__company">Digital Agency Pro</span>
+              <p class="timeline__desc">Built responsive web applications for diverse clients, specializing in e-commerce and SaaS platforms.</p>
+            </div>
+          </div>
+
+          <div class="timeline__item animate-on-scroll" data-delay="300">
+            <div class="timeline__dot" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <span class="timeline__date">2018 — 2020</span>
+              <h3 class="timeline__title">Junior Developer</h3>
+              <span class="timeline__company">StartUp Hub</span>
+              <p class="timeline__desc">Developed and maintained websites for early-stage startups, gaining expertise in full-stack development.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <h2 class="section__title animate-on-scroll">Get in Touch</h2>
+        <p class="section__subtitle animate-on-scroll" data-delay="50">Let's build something great together</p>
+
+        <div class="contact__grid">
+          <div class="contact__info animate-on-scroll" data-delay="100">
+            <div class="contact__info-item">
+              <div class="contact__info-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+              </div>
+              <div>
+                <h4 class="contact__info-label">Email</h4>
+                <a href="mailto:hamad@example.com" class="contact__info-value">hamad@example.com</a>
+              </div>
+            </div>
+
+            <div class="contact__info-item">
+              <div class="contact__info-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <div>
+                <h4 class="contact__info-label">Location</h4>
+                <span class="contact__info-value">Based in Dubai, UAE</span>
+              </div>
+            </div>
+
+            <div class="contact__socials">
+              <a href="#" class="contact__social-link" aria-label="LinkedIn profile" onclick="event.preventDefault()">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                  <rect x="2" y="9" width="4" height="12"/>
+                  <circle cx="4" cy="4" r="2"/>
+                </svg>
+              </a>
+              <a href="#" class="contact__social-link" aria-label="GitHub profile" onclick="event.preventDefault()">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                </svg>
+              </a>
+              <a href="#" class="contact__social-link" aria-label="Twitter profile" onclick="event.preventDefault()">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact__form animate-on-scroll" data-delay="200" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name" class="form-label">Name</label>
+              <input type="text" id="name" name="name" class="form-input" placeholder="Your full name" required autocomplete="name">
+              <span class="form-error" id="nameError" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="your@email.com" required autocomplete="email">
+              <span class="form-error" id="emailError" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="subject" class="form-label">Subject</label>
+              <div class="form-select-wrapper">
+                <select id="subject" name="subject" class="form-input form-select" required>
+                  <option value="" disabled selected>Choose a subject</option>
+                  <option value="project">Project Inquiry</option>
+                  <option value="collaboration">Collaboration</option>
+                  <option value="question">General Question</option>
+                  <option value="other">Other</option>
+                </select>
+                <svg class="form-select-arrow" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"/>
+                </svg>
+              </div>
+              <span class="form-error" id="subjectError" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" name="message" class="form-input form-textarea" placeholder="Tell me about your project..." rows="5" required></textarea>
+              <span class="form-error" id="messageError" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+              <span class="btn__text">Send Message</span>
+              <span class="btn__loader" aria-hidden="true"></span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">&copy; 2026 Hamad. All rights reserved.</p>
+      <div class="footer__socials">
+        <a href="#" class="footer__social-link" aria-label="LinkedIn" onclick="event.preventDefault()">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+            <rect x="2" y="9" width="4" height="12"/>
+            <circle cx="4" cy="4" r="2"/>
+          </svg>
+        </a>
+        <a href="#" class="footer__social-link" aria-label="GitHub" onclick="event.preventDefault()">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+          </svg>
+        </a>
+        <a href="#" class="footer__social-link" aria-label="Twitter" onclick="event.preventDefault()">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+  <script src="js/three-hero.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

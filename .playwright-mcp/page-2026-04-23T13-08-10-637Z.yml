@@ -1,0 +1,134 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - img
+      - generic [ref=e5]:
+        - link "Hallstreet" [ref=e6] [cursor=pointer]:
+          - /url: /
+        - navigation [ref=e7]:
+          - link "Home" [ref=e8] [cursor=pointer]:
+            - /url: /
+          - link "Products" [ref=e9] [cursor=pointer]:
+            - /url: "#"
+        - generic [ref=e10]:
+          - button "Search" [ref=e12] [cursor=pointer]:
+            - img [ref=e13]
+          - link [ref=e16] [cursor=pointer]:
+            - /url: https://wa.me/923002907092
+            - img [ref=e17]
+  - main [ref=e19]:
+    - generic [ref=e26]:
+      - paragraph [ref=e27]: Electronic Components
+      - heading "Quality Electronic Components" [level=1] [ref=e28]
+      - paragraph [ref=e29]: Bulk pricing, fast delivery across Pakistan
+      - link "Shop Now" [ref=e30] [cursor=pointer]:
+        - /url: "#products"
+        - generic [ref=e31]:
+          - img
+          - generic [ref=e32]: Shop Now
+    - generic [ref=e34]:
+      - heading "Trending Now" [level=2] [ref=e35]
+      - generic [ref=e36]:
+        - link "Raspberry Pi 4B Raspberry Pi 4B From PKR 11,000 In Stock" [ref=e37] [cursor=pointer]:
+          - /url: /products/raspberry-pi-4b
+          - generic [ref=e38]:
+            - img "Raspberry Pi 4B" [ref=e40]
+            - generic [ref=e41]:
+              - heading "Raspberry Pi 4B" [level=3] [ref=e42]
+              - paragraph [ref=e43]: From PKR 11,000
+              - generic [ref=e44]: In Stock
+        - link "Industrial Relay Board 8-Channel Industrial Relay Board 8-Channel PKR 4,100 – PKR 4,500 In Stock" [ref=e45] [cursor=pointer]:
+          - /url: /products/industrial-relay-board-8-channel
+          - generic [ref=e46]:
+            - img "Industrial Relay Board 8-Channel" [ref=e48]
+            - generic [ref=e49]:
+              - heading "Industrial Relay Board 8-Channel" [level=3] [ref=e50]
+              - paragraph [ref=e51]: PKR 4,100 – PKR 4,500
+              - generic [ref=e52]: In Stock
+        - link "Test2Product PKR 700 – PKR 1,500 In Stock" [ref=e53] [cursor=pointer]:
+          - /url: /products/test2product
+          - generic [ref=e54]:
+            - img [ref=e57]
+            - generic [ref=e60]:
+              - heading "Test2Product" [level=3] [ref=e61]
+              - paragraph [ref=e62]: PKR 700 – PKR 1,500
+              - generic [ref=e63]: In Stock
+        - link "Hamad IC PKR 890 – PKR 1,500 In Stock" [ref=e64] [cursor=pointer]:
+          - /url: /products/hamad-ic
+          - generic [ref=e65]:
+            - img [ref=e68]
+            - generic [ref=e71]:
+              - heading "Hamad IC" [level=3] [ref=e72]
+              - paragraph [ref=e73]: PKR 890 – PKR 1,500
+              - generic [ref=e74]: In Stock
+    - generic [ref=e76]:
+      - heading "Featured Products" [level=2] [ref=e77]
+      - generic [ref=e78]:
+        - link "Arduino Mega 2560 Arduino Mega 2560 From PKR 3,000 In Stock" [ref=e79] [cursor=pointer]:
+          - /url: /products/arduino-mega-2560
+          - generic [ref=e80]:
+            - img "Arduino Mega 2560" [ref=e82]
+            - generic [ref=e83]:
+              - heading "Arduino Mega 2560" [level=3] [ref=e84]
+              - paragraph [ref=e85]: From PKR 3,000
+              - generic [ref=e86]: In Stock
+        - link "Raspberry Pi 4B Raspberry Pi 4B From PKR 11,000 In Stock" [ref=e87] [cursor=pointer]:
+          - /url: /products/raspberry-pi-4b
+          - generic [ref=e88]:
+            - img "Raspberry Pi 4B" [ref=e90]
+            - generic [ref=e91]:
+              - heading "Raspberry Pi 4B" [level=3] [ref=e92]
+              - paragraph [ref=e93]: From PKR 11,000
+              - generic [ref=e94]: In Stock
+        - link "ESP32 DevKit V1 ESP32 DevKit V1 From PKR 1,300 In Stock" [ref=e95] [cursor=pointer]:
+          - /url: /products/esp32-devkit-v1
+          - generic [ref=e96]:
+            - img "ESP32 DevKit V1" [ref=e98]
+            - generic [ref=e99]:
+              - heading "ESP32 DevKit V1" [level=3] [ref=e100]
+              - paragraph [ref=e101]: From PKR 1,300
+              - generic [ref=e102]: In Stock
+        - link "STM32F407 Discovery STM32F407 Discovery PKR 7,550 – PKR 8,000 In Stock" [ref=e103] [cursor=pointer]:
+          - /url: /products/stm32f407-discovery
+          - generic [ref=e104]:
+            - img "STM32F407 Discovery" [ref=e106]
+            - generic [ref=e107]:
+              - heading "STM32F407 Discovery" [level=3] [ref=e108]
+              - paragraph [ref=e109]: PKR 7,550 – PKR 8,000
+              - generic [ref=e110]: In Stock
+        - link "Industrial Relay Board 8-Channel Industrial Relay Board 8-Channel PKR 4,100 – PKR 4,500 In Stock" [ref=e111] [cursor=pointer]:
+          - /url: /products/industrial-relay-board-8-channel
+          - generic [ref=e112]:
+            - img "Industrial Relay Board 8-Channel" [ref=e114]
+            - generic [ref=e115]:
+              - heading "Industrial Relay Board 8-Channel" [level=3] [ref=e116]
+              - paragraph [ref=e117]: PKR 4,100 – PKR 4,500
+              - generic [ref=e118]: In Stock
+        - link "Test2Product PKR 700 – PKR 1,500 In Stock" [ref=e119] [cursor=pointer]:
+          - /url: /products/test2product
+          - generic [ref=e120]:
+            - img [ref=e123]
+            - generic [ref=e126]:
+              - heading "Test2Product" [level=3] [ref=e127]
+              - paragraph [ref=e128]: PKR 700 – PKR 1,500
+              - generic [ref=e129]: In Stock
+        - link "Hamad IC PKR 890 – PKR 1,500 In Stock" [ref=e130] [cursor=pointer]:
+          - /url: /products/hamad-ic
+          - generic [ref=e131]:
+            - img [ref=e134]
+            - generic [ref=e137]:
+              - heading "Hamad IC" [level=3] [ref=e138]
+              - paragraph [ref=e139]: PKR 890 – PKR 1,500
+              - generic [ref=e140]: In Stock
+  - contentinfo [ref=e141]:
+    - generic [ref=e142]:
+      - paragraph [ref=e143]: © 2026 Hallstreet. All rights reserved.
+      - link "WhatsApp" [ref=e144] [cursor=pointer]:
+        - /url: https://wa.me/923002907092
+        - img [ref=e145]
+        - text: WhatsApp
+  - link "Contact us on WhatsApp" [ref=e147] [cursor=pointer]:
+    - /url: https://wa.me/923002907092?text=Hi%2C%20I'm%20interested%20in%20your%20products.%20Please%20share%20more%20details.
+    - img [ref=e148]
+  - button "Open TanStack Devtools" [ref=e150] [cursor=pointer]:
+    - img "TanStack Devtools" [ref=e151]

@@ -1,0 +1,196 @@
+/* ─── TABLET & BELOW (1024px) ─── */
+@media (max-width: 1024px) {
+  .about__grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .about__photo-wrapper {
+    justify-content: flex-start;
+  }
+
+  .services__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact__grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+}
+
+/* ─── TABLET (768px) ─── */
+@media (max-width: 768px) {
+  .section {
+    padding: 80px 0;
+  }
+
+  .section__subtitle {
+    margin-bottom: 48px;
+  }
+
+  /* Mobile Nav */
+  .hamburger {
+    display: flex;
+  }
+
+  .nav__list {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: min(320px, 85vw);
+    height: 100vh;
+    background-color: var(--color-bg-secondary);
+    flex-direction: column;
+    gap: 0;
+    padding: 88px 32px 32px;
+    transform: translateX(100%);
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: var(--shadow-lg);
+    z-index: 999;
+  }
+
+  .nav__list--open {
+    transform: translateX(0);
+  }
+
+  .nav__item {
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .nav__link {
+    display: block;
+    padding: 16px 0;
+    font-size: 1.05rem;
+  }
+
+  .services__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline {
+    padding-left: 32px;
+  }
+
+  .timeline__dot {
+    left: -28px;
+    width: 12px;
+    height: 12px;
+  }
+
+  .timeline__content {
+    padding: 24px;
+  }
+
+  .hero__cta {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero__cta .btn {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .footer__inner {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+  }
+}
+
+/* ─── LARGE PHONE (480px) ─── */
+@media (max-width: 480px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .nav {
+    height: 64px;
+  }
+
+  .section {
+    padding: 64px 0;
+  }
+
+  .section__title {
+    font-size: 1.75rem;
+  }
+
+  .hero__greeting {
+    font-size: 0.95rem;
+  }
+
+  .hero__subtitle {
+    font-size: 1rem;
+    flex-direction: column;
+  }
+
+  .hero__subtitle-prefix {
+    white-space: normal;
+  }
+
+  .hero__tagline {
+    font-size: 1rem;
+  }
+
+  .about__photo {
+    width: 180px;
+    height: 180px;
+  }
+
+  .about__initials {
+    font-size: 3.5rem;
+  }
+
+  .about__photo-ring {
+    width: 180px;
+    height: 180px;
+    left: calc(50% - 74px);
+    top: 12px;
+  }
+
+  .service-card {
+    padding: 28px 24px;
+  }
+
+  .timeline {
+    padding-left: 28px;
+  }
+
+  .timeline__content {
+    padding: 20px;
+  }
+
+  .timeline__date {
+    font-size: 0.78rem;
+  }
+
+  .btn {
+    padding: 12px 24px;
+    font-size: 0.9rem;
+  }
+}
+
+/* ─── SMALL PHONES (360px) ─── */
+@media (max-width: 360px) {
+  .hero__title {
+    font-size: 2.5rem;
+  }
+
+  .skill-tag {
+    padding: 6px 14px;
+    font-size: 0.8rem;
+  }
+}
+
+/* ─── LARGE SCREENS (1200px+) ─── */
+@media (min-width: 1200px) {
+  .container {
+    padding: 0 32px;
+  }
+
+  .hero__content {
+    max-width: 800px;
+  }
+}

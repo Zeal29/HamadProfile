@@ -1,0 +1,177 @@
+/* ─── KEYFRAMES ─── */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes blink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  33% {
+    transform: translateY(-12px) rotate(2deg);
+  }
+  66% {
+    transform: translateY(8px) rotate(-1deg);
+  }
+}
+
+@keyframes slideInMobile {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes pageReveal {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ─── PAGE REVEAL ─── */
+body {
+  animation: pageReveal 0.6s ease-out;
+}
+
+/* ─── HERO SHAPES FLOATING ─── */
+.hero__shape {
+  animation: float 8s ease-in-out infinite;
+}
+
+.hero__shape--2 { animation-delay: 2s; }
+.hero__shape--3 { animation-delay: 4s; }
+.hero__shape--4 { animation-delay: 1s; }
+.hero__shape--5 { animation-delay: 3s; }
+.hero__shape--6 { animation-delay: 5s; }
+
+/* ─── SCROLL ANIMATIONS ─── */
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.animate-on-scroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Timeline items slide from left */
+.timeline__item.animate-on-scroll {
+  transform: translateX(30px);
+}
+
+.timeline__item.animate-on-scroll.visible {
+  transform: translateX(0);
+}
+
+/* Service cards scale in */
+.service-card.animate-on-scroll {
+  transform: scale(0.95) translateY(20px);
+}
+
+.service-card.animate-on-scroll.visible {
+  transform: scale(1) translateY(0);
+}
+
+/* ─── BUTTON INTERACTIONS ─── */
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn--primary:active {
+  transform: scale(0.97) translateY(0);
+}
+
+/* ─── LINK UNDERLINE ANIMATION ─── */
+.nav__link::after {
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ─── CARD HOVER TRANSITIONS ─── */
+.service-card,
+.timeline__content {
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.4s ease,
+              background-color 0.3s ease;
+}
+
+/* ─── REDUCED MOTION ─── */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms;
+    animation-iteration-count: 1;
+    transition-duration: 0.01ms;
+  }
+
+  .animate-on-scroll {
+    opacity: 1;
+    transform: none;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}

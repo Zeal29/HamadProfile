@@ -1,0 +1,155 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - navigation "Primary navigation" [ref=e3]:
+      - link "Hamad - Home" [ref=e4] [cursor=pointer]:
+        - /url: "#"
+        - text: H
+      - menubar [ref=e5]:
+        - menuitem "About" [ref=e6] [cursor=pointer]
+        - menuitem "Services" [ref=e7] [cursor=pointer]
+        - menuitem "Experience" [ref=e8] [cursor=pointer]
+        - menuitem "Contact" [ref=e9] [cursor=pointer]
+      - button "Toggle light and dark theme" [ref=e11] [cursor=pointer]:
+        - img [ref=e12]
+  - main [ref=e14]:
+    - generic [ref=e16]:
+      - paragraph [ref=e17]: Hello, I'm
+      - heading "Hamad" [level=1] [ref=e18]
+      - generic [ref=e19]:
+        - generic [ref=e20]: I'm a
+        - generic [ref=e21]: W
+        - generic [ref=e22]: "|"
+      - paragraph [ref=e23]: I craft digital experiences that inspire.
+      - generic [ref=e24]:
+        - link "View My Work" [ref=e25] [cursor=pointer]:
+          - /url: "#experience"
+        - link "Get in Touch" [ref=e26] [cursor=pointer]:
+          - /url: "#contact"
+    - generic [ref=e28]:
+      - heading "About Me" [level=2] [ref=e29]
+      - paragraph [ref=e30]: Get to know the person behind the code
+      - generic [ref=e31]:
+        - generic [ref=e34]: H
+        - generic [ref=e36]:
+          - paragraph [ref=e37]: I'm a passionate web developer with a keen eye for design and a love for clean code. I specialize in building modern, responsive websites and web applications that not only look great but perform exceptionally.
+          - paragraph [ref=e38]: With years of experience in the industry, I've had the privilege of working with startups, agencies, and enterprise clients — always pushing for pixel-perfect results and thoughtful user experiences. I believe great software is built at the intersection of design and engineering.
+          - generic [ref=e39]:
+            - heading "Tech Stack" [level=3] [ref=e40]
+            - generic [ref=e41]:
+              - generic [ref=e42]: HTML
+              - generic [ref=e43]: CSS
+              - generic [ref=e44]: JavaScript
+              - generic [ref=e45]: React
+              - generic [ref=e46]: Next.js
+              - generic [ref=e47]: Tailwind CSS
+              - generic [ref=e48]: Node.js
+              - generic [ref=e49]: TypeScript
+              - generic [ref=e50]: Git
+              - generic [ref=e51]: Figma
+          - link "Download Resume" [ref=e52] [cursor=pointer]:
+            - /url: "#"
+            - img [ref=e53]
+            - text: Download Resume
+    - generic [ref=e57]:
+      - heading "Services" [level=2] [ref=e58]
+      - paragraph [ref=e59]: What I bring to the table
+      - generic [ref=e60]:
+        - article [ref=e61]:
+          - img [ref=e64]
+          - heading "Web Development" [level=3] [ref=e67]
+          - paragraph [ref=e68]: Custom websites built with modern technologies, optimized for performance and user experience.
+        - article [ref=e69]:
+          - img [ref=e72]
+          - heading "UI/UX Design" [level=3] [ref=e79]
+          - paragraph [ref=e80]: Beautiful, intuitive interfaces designed to delight users and drive conversions.
+        - article [ref=e81]:
+          - img [ref=e84]
+          - heading "Responsive Design" [level=3] [ref=e86]
+          - paragraph [ref=e87]: Pixel-perfect layouts that work flawlessly across all devices and screen sizes.
+        - article [ref=e88]:
+          - img [ref=e91]
+          - heading "Performance Optimization" [level=3] [ref=e94]
+          - paragraph [ref=e95]: Lightning-fast load times and smooth interactions that keep users engaged.
+    - generic [ref=e97]:
+      - heading "Experience" [level=2] [ref=e98]
+      - paragraph [ref=e99]: My professional journey
+      - generic [ref=e100]:
+        - generic [ref=e103]:
+          - generic [ref=e104]: 2022 — Present
+          - heading "Senior Web Developer" [level=3] [ref=e105]
+          - generic [ref=e106]: TechCorp Solutions
+          - paragraph [ref=e107]: Leading frontend development for enterprise clients, implementing modern React architectures and design systems.
+        - generic [ref=e110]:
+          - generic [ref=e111]: 2020 — 2022
+          - heading "Frontend Developer" [level=3] [ref=e112]
+          - generic [ref=e113]: Digital Agency Pro
+          - paragraph [ref=e114]: Built responsive web applications for diverse clients, specializing in e-commerce and SaaS platforms.
+        - generic [ref=e117]:
+          - generic [ref=e118]: 2018 — 2020
+          - heading "Junior Developer" [level=3] [ref=e119]
+          - generic [ref=e120]: StartUp Hub
+          - paragraph [ref=e121]: Developed and maintained websites for early-stage startups, gaining expertise in full-stack development.
+    - generic [ref=e123]:
+      - heading "Get in Touch" [level=2] [ref=e124]
+      - paragraph [ref=e125]: Let's build something great together
+      - generic [ref=e126]:
+        - generic [ref=e127]:
+          - generic [ref=e128]:
+            - img [ref=e130]
+            - generic [ref=e133]:
+              - heading "Email" [level=4] [ref=e134]
+              - link "hamad@example.com" [ref=e135] [cursor=pointer]:
+                - /url: mailto:hamad@example.com
+          - generic [ref=e136]:
+            - img [ref=e138]
+            - generic [ref=e141]:
+              - heading "Location" [level=4] [ref=e142]
+              - text: Based in Dubai, UAE
+          - generic [ref=e143]:
+            - link "LinkedIn profile" [ref=e144] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e145]
+            - link "GitHub profile" [ref=e149] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e150]
+            - link "Twitter profile" [ref=e152] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e153]
+        - generic [ref=e155]:
+          - generic [ref=e156]:
+            - generic [ref=e157]: Name
+            - textbox "Name" [ref=e158]:
+              - /placeholder: Your full name
+          - generic [ref=e160]:
+            - generic [ref=e161]: Email
+            - textbox "Email" [ref=e162]:
+              - /placeholder: your@email.com
+          - generic [ref=e164]:
+            - generic [ref=e165]: Subject
+            - generic [ref=e166]:
+              - combobox "Subject" [ref=e167] [cursor=pointer]:
+                - option "Choose a subject" [disabled] [selected]
+                - option "Project Inquiry"
+                - option "Collaboration"
+                - option "General Question"
+                - option "Other"
+              - img
+          - generic [ref=e169]:
+            - generic [ref=e170]: Message
+            - textbox "Message" [ref=e171]:
+              - /placeholder: Tell me about your project...
+          - button "Send Message" [ref=e173] [cursor=pointer]:
+            - generic [ref=e174]: Send Message
+  - contentinfo [ref=e175]:
+    - generic [ref=e176]:
+      - paragraph [ref=e177]: © 2026 Hamad. All rights reserved.
+      - generic [ref=e178]:
+        - link "LinkedIn" [ref=e179] [cursor=pointer]:
+          - /url: "#"
+          - img [ref=e180]
+        - link "GitHub" [ref=e184] [cursor=pointer]:
+          - /url: "#"
+          - img [ref=e185]
+        - link "Twitter" [ref=e187] [cursor=pointer]:
+          - /url: "#"
+          - img [ref=e188]
